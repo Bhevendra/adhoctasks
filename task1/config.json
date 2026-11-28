@@ -1,0 +1,24 @@
+
+{
+    "api": {
+        "base_url": "https://api.company-information.service.gov.uk",
+        "API_AUTHENTICATION_KEY" : "c81806ad-cada-4089-9ee5-fbf352cd458c",
+        "items_per_page": 100,
+        "timeout": 30
+    },
+
+    "companies": [
+        {
+            "company_number": "04366849",
+            "company_name": "Shell plc"
+        },
+        {
+            "company_number": "00617987",
+            "company_name": "HSBC Holdings plc"
+        },
+        {
+            "company_number": "00102498",
+            "company_name": "BP p.l.c."
+        }
+    ]
+}
